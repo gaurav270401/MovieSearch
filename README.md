@@ -1,16 +1,130 @@
-# React + Vite
+# 🎬 MovieSearch World
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MovieSearch World is a simple and clean React application that allows users to search movies instantly using the **OMDB API**.
+It displays movies in a responsive grid layout, shows details in a modal, and supports full pagination.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 **Features**
 
-## React Compiler
+* 🔍 Search movies by title
+* 📄 Paginated results (12 movies per page)
+* 🖼️ Uniform movie card layout with fallback image
+* 📱 Fully responsive Bootstrap grid
+* 🔒 Environment variable support (`.env`)
+* 🎞️ Movie details shown in a modal popup
+* ⏳ Loading spinner while fetching data
+* ⚠️ Proper client-side error handling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🗂️ **Project Structure**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+│
+├── components/
+│   ├── SearchBar.jsx        → Search input + button
+│   ├── MovieGrid.jsx        → Shows movies in Bootstrap grid
+│   ├── MovieCard.jsx        → Individual movie card UI
+│   ├── MovieModal.jsx       → Popup with movie details
+│   ├── Pagination.jsx       → Pagination UI
+│
+├── pages/
+│   └── HomePage.jsx         → Main page logic
+│
+├── App.jsx                  → Root component
+└── main.jsx                 → React entry point
+```
+
+---
+
+## 🛠️ **Tools & Technologies Used**
+
+* **React + Vite**
+* **Bootstrap 5**
+* **Axios**
+* **OMDB API**
+* **Environment Variables (.env)**
+
+---
+
+## 🔑 **Environment Variables**
+
+Create a `.env` file in the project root:
+
+```
+VITE_OMDB_API_KEY=your_api_key_here
+```
+
+⚠️ Do NOT commit this file to GitHub.
+Make sure `.env` is added in `.gitignore`.
+
+---
+
+## 📚 **Supported Search Queries**
+
+You can search for **any movie title**, including partial keywords:
+
+* `Avengers`
+* `Batman`
+* `Matrix`
+* `Harry Potter`
+* `Star`
+* `Love`
+* `Spider`
+
+OMDB matches the query using a flexible `s=` parameter.
+
+---
+
+## ▶️ **How to Run the Project Locally**
+
+### **1️⃣ Clone the repository**
+
+```
+git clone https://github.com/yourusername/your-repo.git
+cd your-repo
+```
+
+---
+
+### **2️⃣ Install dependencies**
+
+```
+npm install
+```
+
+---
+
+### **3️⃣ Add `.env`**
+
+```
+VITE_OMDB_API_KEY=your_api_key_here
+```
+
+---
+
+### **4️⃣ Start the development server**
+
+```
+npm run dev
+```
+
+Your app will run at:
+
+```
+http://localhost:5173/
+```
+
+---
+
+
+## 🤝 Contributing
+
+Feel free to fork the repo and submit pull requests. Improvements are always welcome!
+
+---
+
+
+🎉 *Enjoy exploring MovieSearch World!*
